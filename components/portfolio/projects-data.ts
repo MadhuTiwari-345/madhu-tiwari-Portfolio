@@ -8,20 +8,20 @@ export const projects: Project[] = [
       description:
         "LegalTech SaaS for contract drafting, clause risk analysis, case-law research, and matter management.",
       buildNote: "Combines authenticated workflows, PostgreSQL-backed data and LLM-assisted legal research tools.",
-      tags: ["TypeScript", "React 19", "Node.js", "PostgreSQL", "Drizzle ORM", "Clerk", "OpenAI", "Anthropic"],
+      tags: ["TypeScript", "React 19", "Node.js", "PostgreSQL", "Drizzle ORM", "Clerk", "Gemini", "OpenAI"],
       repo: "https://github.com/MadhuTiwari-345/Lex-Intelligence",
       live: "https://lex-intelligence-beta.vercel.app/",
       year: "2026",
       gradient: ["#c8a8ff", "#ff6b5b"],
       previewLabel: "lex.ai / legal intelligence",
-      image: "https://image.thum.io/get/width/1200/crop/800/https://lex-intelligence-beta.vercel.app/",
-      architectureBasis: "Verified against replit.md and artifacts/api-server/src/app.ts: React/Vite client, Express 5 API, Clerk middleware, PostgreSQL via Drizzle and OpenAI integration. A separate RAG service is not established by the inspected files.",
+      image: "/projects/lexai-preview.svg",
+      architectureBasis: "Verified against artifacts/api-server/src/app.ts and the API package: React/Vite client, Express 5 API, Clerk middleware, PostgreSQL via Drizzle and a provider-neutral OpenAI-compatible AI integration.",
       architecture: {
         nodes: [
           { id: "client", label: "React Client", type: "client", x: 14, y: 50 },
           { id: "auth", label: "Clerk Auth", type: "server", x: 38, y: 22 },
           { id: "api", label: "Express API", type: "server", x: 52, y: 56 },
-          { id: "ai", label: "OpenAI Integration", type: "ai", x: 78, y: 28 },
+          { id: "ai", label: "AI Provider", type: "ai", x: 78, y: 28 },
           { id: "db", label: "PostgreSQL", type: "db", x: 78, y: 80 },
         ],
         edges: [
@@ -101,13 +101,12 @@ export const projects: Project[] = [
       tagline: "Job Discovery & Recruitment Platform",
       description:
         "Connects job seekers with opportunities and gives employers a streamlined recruitment workflow.",
-      buildNote: "Models two user journeys: candidate discovery and employer-side recruitment workflows.",
+      buildNote: "The current public URL resolves to a Vercel sign-in screen instead of the product. The source repository or an accessible deployment is needed before its live functionality can be verified; this card now shows a designed product preview instead of an access-gate screenshot.",
       tags: ["Web App", "Job Search", "Recruitment", "Career Platform"],
-      live: "https://hireplane.vercel.app/",
       year: "2026",
       gradient: ["#8b7bff", "#45c6d9"],
       previewLabel: "hireplane / jobs",
-      image: "https://image.thum.io/get/width/1200/crop/800/https://hireplane.vercel.app/",
+      image: "/projects/hireplane-preview.svg",
       architectureBasis: "No source repository is linked on this card. This is a user-flow sketch based on the product description, not a verified backend architecture.",
       architecture: {
         nodes: [
