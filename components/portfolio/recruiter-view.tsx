@@ -183,7 +183,7 @@ export function RecruiterView() {
           </div>
           <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-border px-7 py-5 text-xs text-muted-foreground sm:px-10 print:mt-5 print:border-black/20 print:px-0 print:text-black">
             <span>Madhu Tiwari · New Delhi, India</span>
-            <span>Portfolio: madhu-tiwari-portfolio.vercel.app</span>
+            <span>Portfolio: madhutiwari.arviqdigitalsolution.live</span>
           </footer>
         </article>
         <p className="mt-4 text-center text-xs text-muted-foreground print:hidden">A focused, printable profile. The experimental MADHU.OS portfolio remains unchanged.</p>
