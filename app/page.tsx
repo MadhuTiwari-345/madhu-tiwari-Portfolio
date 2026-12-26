@@ -9,6 +9,8 @@ import { ProjectsSection } from "@/components/portfolio/projects-section"
 import { ExperienceTimeline } from "@/components/portfolio/experience-timeline"
 import { GitHubActivityPanel } from "@/components/portfolio/github-activity-panel"
 import { TerrainSection } from "@/components/portfolio/terrain-section"
+import { SystemMap } from "@/components/portfolio/system-map"
+import { CaseStudies } from "@/components/portfolio/case-studies"
 
 export default function Page() {
   return (
@@ -32,6 +34,8 @@ export default function Page() {
       <ExperienceTimeline />
       <GitHubActivityPanel />
       <CommandDeck />
+      <SystemMap />
+      <CaseStudies />
       <TerrainSection />
     </main>
   )
