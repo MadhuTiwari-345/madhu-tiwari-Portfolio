@@ -101,8 +101,9 @@ export const projects: Project[] = [
       tagline: "Job Discovery & Recruitment Platform",
       description:
         "Connects job seekers with opportunities and gives employers a streamlined recruitment workflow.",
-      buildNote: "The current public URL resolves to a Vercel sign-in screen instead of the product. The source repository or an accessible deployment is needed before its live functionality can be verified; this card now shows a designed product preview instead of an access-gate screenshot.",
+      buildNote: "The live Vercel deployment is available. The original source is not linked to GitHub, so deeper application changes require recovering the project source or exporting it from its original builder.",
       tags: ["Web App", "Job Search", "Recruitment", "Career Platform"],
+      live: "https://hireplane.vercel.app/",
       year: "2026",
       gradient: ["#8b7bff", "#45c6d9"],
       previewLabel: "hireplane / jobs",
